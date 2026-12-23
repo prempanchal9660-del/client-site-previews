@@ -85,3 +85,4 @@ footer{background:var(--night);color:#fff;padding:clamp(72px,7vw,112px) 0 36px;b
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 
 @media(min-width:941px){.over::after{background:linear-gradient(180deg,#050c2000 45%,#050c20e0 82%,#050c20f2 100%)}}
+@media(min-width:941px){.hero.home h1{font-size:clamp(44px,5.1vw,84px);max-width:9.6em}.hero.home .w{padding-top:140px}}
