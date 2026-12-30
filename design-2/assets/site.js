@@ -25,7 +25,7 @@ if(f)f.addEventListener('submit',e=>{e.preventDefault();const d=new FormData(f);
 const c=$('#copy');
 if(c)c.addEventListener('click',async()=>{const p=$('.done pre');try{await navigator.clipboard.writeText(p.textContent);c.textContent='Copied'}catch{const r=document.createRange();r.selectNodeContents(p);const s=getSelection();s.removeAllRanges();s.addRange(r);c.textContent='Selected. Press Ctrl+C'}});
 // 3D: fetched as soon as the page has settled, so it is ready before the visitor reaches it
-const fl=$$('.flow,.s3');if(fl.length){let done=0;const get=()=>{if(done++)return;const j=document.createElement('script');j.src='assets/flow.js';j.onerror=()=>fl.forEach(e=>e.classList.add('no3d'));document.body.append(j)};
+const fl=$$('.flow,.s3');if(fl.length){let done=0;const get=()=>{if(done++)return;const j=document.createElement('script');j.src='assets/flow.js?v=8a2d1b20';j.onerror=()=>fl.forEach(e=>e.classList.add('no3d'));document.body.append(j)};
   const idle=()=>(window.requestIdleCallback||(f=>setTimeout(f,300)))(get);document.readyState==='complete'?idle():addEventListener('load',idle);
   const o=new IntersectionObserver(x=>{if(x.some(e=>e.isIntersecting)){o.disconnect();get()}},{rootMargin:'900px'});fl.forEach(e=>o.observe(e))}
 }
